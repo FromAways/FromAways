@@ -6,8 +6,6 @@
 <a href="https://hawi.lol"><img src="https://img.shields.io/badge/hawi.lol-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="hawi.lol" /></a>
 <img src="https://hits.sh/github.com/FromAways.svg?style=for-the-badge&label=Vues&color=FFFFFF&labelColor=111111" alt="Vues" />
 
-<img src="./banner.jpg?v=3" alt="Bannière" width="100%" />
-
 </div>
 
 ---
