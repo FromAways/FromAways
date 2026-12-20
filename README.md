@@ -28,9 +28,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=lua,py,go,js,ts,cs,html,css&theme=dark" alt="Lua, Python, Go, JavaScript, TypeScript, C#, HTML, CSS" />
-<br/>
-<img src="https://skillicons.dev/icons?i=robloxstudio,nodejs,discordjs,react,nextjs,prisma,postgres,sqlite,workers,github&theme=dark" alt="Roblox Studio, Node.js, discord.js, React, Next.js, Prisma, PostgreSQL, SQLite, Cloudflare Workers, GitHub" />
+<img src="https://skillicons.dev/icons?i=lua,py,go,js,ts,cs&theme=dark" alt="Lua, Python, Go, JavaScript, TypeScript, C#" />
 
 </div>
 
