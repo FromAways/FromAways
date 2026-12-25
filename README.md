@@ -12,7 +12,7 @@
 
 ## 👨‍💻⤷ Overview
 
-- 🦋 ၊| **Serveur Discord** : [/pseudo](https://discord.gg/azurafa)
+- 🦋 ၊| **Serveur Discord** : [/azurafa](https://discord.gg/azurafa)
 - 💬 ၊| **Discord** : **@hawi**
 
 ## 🚀⤷ Projets
